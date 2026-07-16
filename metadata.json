@@ -1,0 +1,6 @@
+{
+  "name": "TestrxBox Tools",
+  "description": "Premium developer utility for custom HTML injection, code editing, and real-time interactive sandbox simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
